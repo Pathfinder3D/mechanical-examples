@@ -1,5 +1,5 @@
 # Pathfinder3D mechanical examples
-
+https://pathfinder3d.io
 Build seven editable mechanical designs with plain JavaScript. Start with a link and two bores, explore a sliding carriage, or change the timing of a walking robot. The files build locally with Node.js 20 or newer. There are no npm dependencies.
 
 ## Build and open a model
